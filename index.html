@@ -2,68 +2,85 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Gia Huy – Sinh viên Công nghệ thông tin</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GIA HUY – Sinh viên Công nghệ thông tin</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;700&family=Dancing+Script:wght@600&family=Roboto+Slab:wght@400;500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <a class="brand" href="#top">Gia Huy</a>
-    <nav aria-label="Điều hướng">
-      <a href="#about">Giới thiệu</a>
-      <a href="#skills">Kỹ năng</a>
 
-      <a href="#hobbies">Sở thích</a>
-      <a href="#contact">Liên hệ</a>
-    </nav>
-    <button id="theme" type="button" aria-label="Đổi giao diện sáng hoặc tối">◐</button>
+<button class="menu-btn" id="menuBtn" type="button" aria-label="Mở menu" aria-expanded="false">☰</button>
+
+<aside class="sidebar" id="sidebar">
+  <a class="logo" href="#home" aria-label="Về đầu trang">SINE</a>
+  <nav aria-label="Điều hướng chính">
+    <a href="#home">Trang chủ</a>
+    <a href="#about">Về tôi</a>
+    <a href="#skills">Kỹ năng</a>
+    <a href="#projects">Dự án</a>
+    <a href="#hobbies">Sở thích</a>
+    <a href="#contact">Liên hệ</a>
+  </nav>
+  <div class="social">
+    <a href="https://www.facebook.com/Sine.GiaHuy" aria-label="Facebook">Fb</a>
+    <a href="https://github.com/huyle071127-crypto" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
+    <a href="mailto:hle343530@gmail.com" aria-label="Email">✉</a>
   </div>
-</header>
+</aside>
 
-<main id="top">
-  <div class="wrap hero">
-    <div>
-      <h1>Hi, mình là <span>Gia Huy.</span></h1>
-      <p class="lead">Tĩnh lặng để thấu hiểu, bền bỉ để vươn xa</p>
-      <div class="btns">
-        <a class="btn primary" href="#projects">Xem dự án</a>
-        <a class="btn" href="#contact">Liên hệ mình</a>
+<main>
+  <!-- Trang chủ -->
+  <section class="hero" id="home">
+    <!-- Thêm ảnh của bạn vào images/hero.jpg -->
+    <div class="hero-photo" aria-hidden="true">
+  <p class="mono-name">Gia<br><span>Huy</span></p>
+  <p class="mono-sub">UITer · Công nghệ thông tin</p>
+</div>
+    <div class="hero-text">
+      <div class="slides">
+        <div class="slide">
+          <div class="quote">
+            <p class="big">Bền bỉ để vươn xa</p>
+            <span class="script">Tĩnh lặng để thấu hiểu</span>
+          </div>
+        </div>
+        <div class="slide">
+          <div class="quote">
+            <p class="big">Đừng ngừng học hỏi mỗi ngày</p>
+            <span class="script">Mỗi dòng code là một bước tiến</span>
+          </div>
+        </div>
+      </div>
+      <div class="dots">
+        <button type="button" aria-label="Slide 1"></button>
+        <button type="button" aria-label="Slide 2"></button>
       </div>
     </div>
-    <aside class="status" aria-label="Trạng thái hiện tại">
-      <h2><span class="dot"></span>Hiện tại</h2>
-      <dl>
-        <dt>Đang học</dt><dd>một số ngôn ngữ lập trình cơ bản và tìm hiểu về AI</dd>
-        <dt>Đang làm</dt><dd>Ứng dụng quản lý chi tiêu</dd>
-       
-      </dl>
-    </aside>
-  </div>
+  </section>
 
-  <section id="about">
-    <div class="wrap">
-      <h2>Giới thiệu</h2>
-      <div class="about">
-        <div>
+  <!-- Về tôi -->
+  <section class="section" id="about">
+    <div class="container about">
+      <!-- Thêm ảnh của bạn vào images/avatar.jpg -->
+      <div class="frame"><div class="avatar" role="img" aria-label="Ảnh đại diện"></div></div>
+      <div>
+        <h2>Tiểu sử và con người</h2>
           <p>Mình học tại Trường Đại học Công nghệ Thông tin - Đại học quốc gia TP.Hồ Chí Minh, chuyên ngành Công nghệ thông tin. Mình bắt đầu lập trình từ năm nhất bằng C++ và từ đó mê việc giải quyết vấn đề bằng code.</p>
           <p>Mình thích làm web vì kết quả hiện ra ngay trên màn hình và ai cũng dùng được. Mục tiêu của mình là trở thành lập trình viên full-stack và đóng góp cho những sản phẩm hữu ích với người dùng thật. Và mục tiêu mình đang hướng đến là làm ra một ứng dụng có ích cho cộng đồng.</p>
-        </div>
         <ul class="facts">
           <li><span>Ngành học</span><span>Công nghệ thông tin</span></li>
           <li><span>Năm học</span><span>Năm 2</span></li>
           <li><span>GPA</span><span>7.8 / 10.0</span></li>
           <li><span>Quê quán</span><span>Vĩnh Long, Mang Thít</span></li>
-          
         </ul>
       </div>
     </div>
   </section>
 
-  <section id="skills">
-    <div class="wrap">
+  <!-- Kỹ năng -->
+  <section class="section alt" id="skills">
+    <div class="container">
       <h2>Kỹ năng</h2>
       <div class="skills">
         <div>
@@ -90,10 +107,21 @@
     </div>
   </section>
 
-  
+  <!-- Dự án -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2>Dự án</h2>
+        <div class="empty">
+          <span class="empty-icon" aria-hidden="true">⌛</span>
+          <h3>Đang chờ cập nhật</h3>
+          <p>Mình đang học và xây dựng những dự án đầu tiên. Khi hoàn thành, mình sẽ đăng lên đây.</p>
+        </div>
+    </div>
+  </section>
 
-  <section id="hobbies">
-    <div class="wrap">
+  <!-- Sở thích -->
+  <section class="section alt" id="hobbies">
+    <div class="container">
       <h2>Sở thích</h2>
       <div class="hobbies">
         <div class="hobby"><b>🎧</b><div><h3>Nghe nhạc khi học bài</h3><p>Lo-fi và nhạc không lời giúp mình tập trung hàng giờ.</p></div></div>
@@ -104,21 +132,11 @@
     </div>
   </section>
 
-  <section id="contact" class="contact">
-    <div class="wrap">
-      <h2>Liên hệ</h2>
-      <p>Mình đang tìm cơ hội thực tập và các dự án để học hỏi. Nếu bạn có ý tưởng muốn trao đổi, hãy nhắn cho mình.</p>
-      <div class="btns">
-        <a class="btn primary" href="mailto:hle343530@gmail.com">hle343530@gmail.com</a>
-        <a class="btn" href="https://github.com/huyle071127-crypto"target="_blank" rel="noopener noreferrer">GitHub</a>
-      </div>
-    </div>
-  </section>
-</main>
+  
 
-<footer>
-  <div class="wrap">© 2026 Gia Huy. Trang web viết bằng HTML, CSS và JavaScript thuần.</div>
-</footer>
+
+  <footer>© 2026 Gia Huy. Trang web viết bằng HTML, CSS và JavaScript thuần.</footer>
+</main>
 
 <script src="script.js"></script>
 </body>
