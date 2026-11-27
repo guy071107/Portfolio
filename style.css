@@ -62,7 +62,7 @@ p{margin:0 0 14px}
 .frame{position:relative}
 .frame::before{content:"";position:absolute;top:14px;left:-14px;right:14px;bottom:-14px;border:1px solid var(--accent);border-radius:12px}
 .avatar{position:relative;aspect-ratio:4/3.4;border-radius:12px;
-  background:url("images/avatar.jpg") center/cover no-repeat,linear-gradient(135deg,#123a6e,#08101f)}
+  background:url("images/avatar.JPG") center/cover no-repeat,linear-gradient(135deg,#123a6e,#08101f)}
 .about p{font-size:15px;color:#cdd8ea}
 .facts{list-style:none;margin:20px 0 0;padding:0;font-size:15px}
 .facts li{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line)}
